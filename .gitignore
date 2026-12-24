@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local database files
+cliniccare.db
+cliniccare.db-shm
+cliniccare.db-wal
+data/*.db
+data/*.db-shm
+data/*.db-wal
